@@ -19,7 +19,7 @@ from gen_part2 import oeuvre_fiche
 def build_ch06():
     s = []
     s += [P('OBJET D\'ÉTUDE · CH 06', 'ch_num'), P('La Littérature d\'idées', 'ch_title'),
-          P('XVIe-XVIIIe · Repères + fiches œuvres (session 2027)', 'ch_sub'), hr(), sp(8)]
+          P('XVIe-XVIIIe · Repères + fiches œuvres au programme (session 2028)', 'ch_sub'), hr(), sp(8)]
 
     s.append(section_hdr('PARTIE 1 — REPÈRES DU GENRE')); s.append(sp(8))
     s.append(tbox([
@@ -88,7 +88,7 @@ def build_ch06():
 def build_ch07():
     s = []
     s += [P('OBJET D\'ÉTUDE · CH 07', 'ch_num'), P('Le Théâtre (XVIIe-XXIe)', 'ch_title'),
-          P('Repères du genre + fiches œuvres (session 2027)', 'ch_sub'), hr(), sp(8)]
+          P('Repères du genre + fiches œuvres au programme (session 2028)', 'ch_sub'), hr(), sp(8)]
 
     s.append(section_hdr('PARTIE 1 — REPÈRES DU GENRE')); s.append(sp(8))
     s.append(tbox([
@@ -152,12 +152,12 @@ def build_ch07():
 
 
 # ════════════════════════════════════════════════════════════════════════════
-# CH08 — LE ROMAN ET LE RÉCIT (les deux séries d'œuvres)
+# CH08 — LE ROMAN ET LE RÉCIT (œuvres session 2028 : Chrétien de Troyes, Zola, Schwarz-Bart)
 # ════════════════════════════════════════════════════════════════════════════
 def build_ch08():
     s = []
     s += [P('OBJET D\'ÉTUDE · CH 08', 'ch_num'), P('Le Roman et le Récit', 'ch_title'),
-          P('Repères + fiches œuvres (objet renouvelé : deux séries)', 'ch_sub'), hr(), sp(8)]
+          P('Du Moyen Âge au XXIe · Repères + fiches œuvres au programme (session 2028)', 'ch_sub'), hr(), sp(8)]
 
     s.append(section_hdr('PARTIE 1 — REPÈRES DU GENRE')); s.append(sp(8))
     s.append(tbox([
@@ -168,10 +168,10 @@ def build_ch08():
         ("<b>Fonctions :</b> divertir (romanesque), peindre la société, explorer l'intériorité, dire le monde et la mémoire.", 'def_body'),
     ], bg=LBLUE_BG, brd=LBLUE_BRD, title='L\'essentiel sur le roman')); s.append(sp(7))
     s.append(tbox([
-        ("<b>Important :</b> l'objet d'étude « roman » a été renouvelé. Selon l'année de ta classe, tu étudies <b>une</b> œuvre parmi <b>deux séries possibles</b>. Repère ci-dessous celle de ton professeur.", 'def_body'),
-    ], bg=RED_BG, brd=RED_BRD)); s.append(sp(10))
+        ("<b>Programme session 2028</b> (élève en 1ère en 2026-2027) : l'objet « roman » a été renouvelé. Les trois œuvres ci-dessous sont au programme ; ton professeur en étudie <b>une</b>.", 'def_body'),
+    ], bg=LBLUE_BG, brd=LBLUE_BRD)); s.append(sp(10))
 
-    s.append(section_hdr('PARTIE 2 — SÉRIE RENOUVELÉE (programmes récents)', color=DARK_NAVY)); s.append(sp(8))
+    s.append(section_hdr('PARTIE 2 — FICHES ŒUVRES AU PROGRAMME', color=DARK_NAVY)); s.append(sp(8))
     s.append(oeuvre_fiche(
         'Chrétien de Troyes, Le Chevalier de la charrette', 'Parcours : « Le roman et l\'invention de l\'amour »',
         ["<b>Contexte :</b> roman courtois en vers (XIIe s.), à lire en édition bilingue. Matière de Bretagne (légende arthurienne).",
@@ -194,50 +194,27 @@ def build_ch08():
          "<b>Enjeu du parcours :</b> tisser la mémoire collective et individuelle pour habiter le monde."]),
     ); s.append(sp(10))
 
-    s.append(section_hdr('PARTIE 3 — SÉRIE PRÉCÉDENTE (maintenue jusqu\'à récemment)', color=DARK_GREEN)); s.append(sp(8))
-    s.append(oeuvre_fiche(
-        'Abbé Prévost, Manon Lescaut', 'Parcours : « Personnages en marge, plaisirs du romanesque »',
-        ["<b>Contexte :</b> roman-mémoires (1731). Passion scandaleuse et fatale.",
-         "<b>Intrigue :</b> le chevalier des Grieux sacrifie tout (rang, morale) pour Manon, séduisante et inconstante.",
-         "<b>Personnages en marge :</b> tricherie, prison, exil — des héros hors des normes sociales.",
-         "<b>Enjeu du parcours :</b> le plaisir romanesque né de la passion et de la transgression."],
-        bg=GREEN_BG, brd=GREEN_BRD,
-    )); s.append(sp(6))
-    s.append(oeuvre_fiche(
-        'Balzac, La Peau de chagrin', 'Parcours : « Les romans de l\'énergie : création et destruction »',
-        ["<b>Contexte :</b> roman de 1831, entre réalisme et fantastique.",
-         "<b>Intrigue :</b> Raphaël obtient une peau magique qui exauce ses désirs mais rétrécit — et raccourcit sa vie — à chaque vœu.",
-         "<b>Symbole :</b> tension entre <b>désir</b> (énergie vitale) et sa consommation destructrice.",
-         "<b>Enjeu du parcours :</b> l'énergie comme force de création et de destruction."],
-        bg=GREEN_BG, brd=GREEN_BRD,
-    )); s.append(sp(6))
-    s.append(oeuvre_fiche(
-        'Colette, Sido suivi de Les Vrilles de la vigne', 'Parcours : « La célébration du monde »',
-        ["<b>Contexte :</b> textes de Colette (1929-1930) célébrant l'enfance, la mère (Sido) et la nature.",
-         "<b>Thèmes :</b> les sens, le jardin, les animaux, le lien à la mère ; un regard émerveillé sur le vivant.",
-         "<b>Style :</b> écriture sensorielle et poétique, attention au détail concret.",
-         "<b>Enjeu du parcours :</b> la littérature comme célébration du monde et des sensations."],
-        bg=GREEN_BG, brd=GREEN_BRD,
-    )); s.append(sp(10))
-
-    s.append(section_hdr('PARTIE 4 — QUIZ & SUJET TYPE BAC', color=DARK_RED)); s.append(sp(8))
+    s.append(section_hdr('PARTIE 3 — QUIZ', color=DARK_GREEN)); s.append(sp(8))
     quiz_block(s, [
         ('Q1', "Qu'est-ce que la focalisation interne ?",
          "Le récit est filtré par le regard et la conscience d'un personnage (on ne sait que ce qu'il sait)."),
-        ('Q2', "Qu'est-ce qu'un personnage en marge ? Donnez un exemple.",
-         "Un personnage hors des normes sociales (Manon et des Grieux ; les marginaux romanesques) : sa transgression nourrit le romanesque."),
+        ('Q2', "Qu'est-ce que l'amour courtois (fin'amor) ?",
+         "Un code amoureux médiéval : dévotion absolue du chevalier à sa dame, épreuves, tension entre honneur et passion (Chrétien de Troyes)."),
         ('Q3', "Quel est le projet du roman naturaliste ?",
-         "Observer et dévoiler les déterminismes sociaux et héréditaires (Zola), comme une « expérience »."),
+         "Observer et « dévoiler » les déterminismes sociaux et héréditaires (Zola, Pot-Bouille), comme une « expérience »."),
         ('Q4', "Pourquoi le roman est-il dit « protéiforme » ?",
-         "Parce qu'il prend des formes très variées (courtois, réaliste, naturaliste, poétique, mémoriel) à travers les siècles."),
+         "Parce qu'il prend des formes très variées (courtois, réaliste/naturaliste, mémoriel et poétique) du Moyen Âge au XXIe siècle."),
+        ('Q5', "Que « tisse » le roman de Schwarz-Bart ?",
+         "La mémoire d'une lignée de femmes et de la créolité guadeloupéenne, pour habiter le monde."),
     ])
-    s.append(sp(2))
+
+    s.append(section_hdr('PARTIE 4 — SUJET TYPE BAC', color=DARK_RED)); s.append(sp(8))
     box_block(s, [
-        ('Dissertation', 'Le personnage de roman',
-         "« Le roman doit-il représenter le réel ou nous en faire rêver ? » (avec l'œuvre et le parcours).",
-         "<b>I. Le roman peint le réel</b> (réalisme/naturalisme, peinture sociale ; Zola). "
-         "<b>II. Mais il fait aussi rêver et célèbre le romanesque</b> (passion, aventure, merveilleux, célébration ; Manon Lescaut, Chrétien de Troyes, Colette). "
-         "<b>III. Souvent il fait les deux : transfigurer le réel</b> (énergie balzacienne, mémoire poétique ; Balzac, Schwarz-Bart). "
+        ('Dissertation', 'Le roman : miroir ou rêve ?',
+         "« Le roman doit-il représenter le réel ou nous en faire rêver ? » (avec l'œuvre et le parcours étudiés).",
+         "<b>I. Le roman peint le réel</b> (réalisme/naturalisme, peinture critique de la société ; Zola, Pot-Bouille). "
+         "<b>II. Mais il fait aussi rêver et célèbre le romanesque</b> (merveilleux courtois, idéal amoureux, aventure ; Chrétien de Troyes). "
+         "<b>III. Souvent il transfigure le réel</b> (mémoire poétique, oralité, voix des dominé·es ; Schwarz-Bart). "
          "<b>Ccl :</b> le roman oscille entre miroir du monde et puissance d'imaginaire — et c'est sa richesse."),
     ])
     return s

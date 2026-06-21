@@ -1,8 +1,8 @@
-# Français — 1ère (préparation EAF, session 2027)
+# Français — 1ère (préparation EAF, session 2028)
 
 Préparation complète aux **épreuves anticipées de français** (écrit + oral) pour la
-**voie générale**. Méthodologie rigoureuse + objets d'étude + **fiches par œuvre au
-programme**.
+**voie générale**, programme de l'**année 2026-2027 (session 2028 du bac)**.
+Méthodologie rigoureuse + objets d'étude + **fiches sur toutes les œuvres au programme**.
 
 ## Contenu
 
@@ -19,18 +19,19 @@ programme**.
 
 Chaque objet d'étude (CH05-08) : **repères du genre · fiches œuvres · quiz · sujet type bac**.
 
-## Œuvres au programme couvertes (session 2027, voie générale)
+## Œuvres au programme couvertes (session 2028, voie générale)
 
-| Objet d'étude | Œuvres (le professeur en choisit **une**) |
+**Les 12 œuvres du programme sont traitées** (3 par objet d'étude). Ton professeur en
+étudie une par objet ; toutes sont fichées ci-dessous.
+
+| Objet d'étude | Œuvres (les 3 au programme) |
 |---|---|
 | **Poésie** | Rimbaud, *Cahier de Douai* · Ponge, *La Rage de l'expression* · Dorion, *Mes forêts* |
 | **Littérature d'idées** | La Boétie, *Discours de la servitude volontaire* · Fontenelle, *Entretiens sur la pluralité des mondes* · Graffigny, *Lettres d'une Péruvienne* |
 | **Théâtre** | Corneille, *Le Menteur* · Musset, *On ne badine pas avec l'amour* · Sarraute, *Pour un oui ou pour un non* |
-| **Roman** | *objet renouvelé* — les **deux séries** sont traitées (Chrétien de Troyes / Zola / Schwarz-Bart **et** Prévost / Balzac / Colette) |
+| **Roman** *(objet renouvelé en 2026-2027)* | Chrétien de Troyes, *Le Chevalier de la charrette* · Zola, *Pot-Bouille* · Schwarz-Bart, *Pluie et vent sur Télumée Miracle* |
 
-> ⚠️ Vérifie auprès de ton professeur les **4 œuvres exactes** que vous étudiez (une par
-> objet d'étude). Les fiches méthodologiques (CH01-04) sont valables quelles que soient
-> les œuvres.
+> Les fiches méthodologiques (CH01-04) sont valables quelles que soient les œuvres.
 
 ## Régénérer
 

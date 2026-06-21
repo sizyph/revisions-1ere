@@ -89,7 +89,7 @@ def build_ch04():
 def build_ch05():
     s = []
     s += [P('OBJET D\'ÉTUDE · CH 05', 'ch_num'), P('La Poésie (XIXe-XXIe)', 'ch_title'),
-          P('Repères du genre + fiches œuvres au programme (session 2027)', 'ch_sub'), hr(), sp(8)]
+          P('Repères du genre + fiches œuvres au programme (session 2028)', 'ch_sub'), hr(), sp(8)]
 
     s.append(section_hdr('PARTIE 1 — REPÈRES DU GENRE')); s.append(sp(8))
     s.append(tbox([

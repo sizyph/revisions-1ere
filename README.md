@@ -20,10 +20,10 @@ Newton, énergie (mécanique et électrique), ondes, optique. Chaque chapitre :
 socratique (`/prof-physique-chimie`).
 
 ### 📚 [Français](francais/) — 8 chapitres
-Préparation aux **épreuves anticipées (EAF, session 2027)** : méthodologie (commentaire,
+Préparation aux **épreuves anticipées (EAF, session 2028)** : méthodologie (commentaire,
 dissertation, oral), outils d'analyse (mouvements, figures, registres, versification),
 et les **4 objets d'étude** (poésie, littérature d'idées, théâtre, roman) avec des
-**fiches par œuvre au programme**. Chaque chapitre : **repères · fiches œuvres ·
+**fiches sur les 12 œuvres au programme**. Chaque chapitre : **repères · fiches œuvres ·
 quiz · sujet type bac**.
 
 ### 🌍 [Histoire-Géographie](histoire-geo/) — 10 chapitres
@@ -54,10 +54,10 @@ gérant le style et la police).
 ## Note sur le programme de français
 
 Le programme national de français est renouvelé par quart chaque année. Ces fiches
-couvrent la liste de la **session 2027** (élève en 1ère en 2025-2026), et — pour
-l'objet « roman », récemment renouvelé — **les deux séries d'œuvres possibles**, afin
-que celle de ta classe soit forcément couverte. Vérifie auprès de ton professeur les
-**4 œuvres exactes** (une par objet d'étude) que vous étudiez.
+couvrent **l'intégralité du programme de la session 2028** (élève en 1ère en
+2026-2027) : les **12 œuvres** (3 par objet d'étude), dont la série renouvelée de
+l'objet « roman » (Chrétien de Troyes, Zola, Schwarz-Bart). Ton professeur étudie une
+œuvre par objet — toutes sont fichées.
 
 ## Licence
 
